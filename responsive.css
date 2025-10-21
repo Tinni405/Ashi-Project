@@ -1,0 +1,336 @@
+@media (max-width: 768px){
+
+
+    #nav{
+        padding: 10px !important;
+        box-shadow:rgba(17, 12, 46, 0.15) 0px 48px 100px 0px ;
+}
+
+    #nav .menu_btn {
+        background-color: transparent;
+        line-height: 0;
+        padding: 5px;
+        border: 1px solid #353535;
+        color: #353535;
+
+}
+    .offcanvas{
+        max-width: 80%;
+    }
+    #banner .follow-me{
+        display: none !important;
+    }
+    
+    #banner .contains{
+        padding: 30px 10px;
+        text-align: center;
+    }
+    #banner .contains h4{
+        justify-content: center;
+    }
+
+     #banner .contains h2{
+        font-size: 42px;
+    }
+
+    #banner .contains p{
+        font-size: 16px;
+    }
+
+    #banner .btns a:last-child{
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    #about .ellipse{
+        display: none;
+    }
+
+    #about .contains{
+        padding: 20px;
+    }
+
+    #about img{
+        transform:rotateY(-180deg) ;
+    }
+
+    #about  {
+          background : linear-gradient(to bottom, #FFD233, #FFF5CB);
+    }
+
+    .card-item{
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .card-circle img{
+        width: 55px;
+        height: 55px;
+    }
+
+    .card-item h5{
+        font-size: 18px;
+    }
+
+    .card-item p{
+        font-size: 15px;
+    }
+
+ /* branding */
+    .section-4{
+        padding: 0 !important;
+        margin-top: 30px !important;
+    }
+    .section-4 .Ellipse {
+        display: none;
+    }
+    .section-4 .arrow {
+        display: none;
+    }
+    .design-box {
+        flex-direction: column;
+        text-align: center;
+        background: linear-gradient(45deg, #FFCC00, #FFF5CB);
+        border-radius: 0px;
+        overflow: hidden;
+        position: relative;
+    }
+    .section-4 .container{
+        padding: 0px;
+        margin: 0;
+    }
+    .img-box {
+        order: -1;
+        margin-top: 10px;
+        margin-bottom: -15px;
+    }
+    .design-box h2 {
+        font-size: 26px;
+        padding-top: 30px;
+    }
+    .design-box p {
+        font-size: 14px;
+        line-height: 170%;
+    }
+    .project-btn {
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+    .img-box img {
+        margin-bottom: -4px;
+        padding:15px 0;
+    }
+
+    /* What Do I Help */
+    #website {
+        padding: 20px 10px;
+    }
+    #website .ditails {
+        text-align: center !important;
+    }
+    #website .help {
+        margin-bottom: 15px;
+        text-align: center !important;
+        font-size: 35px !important;
+    }
+    #website .ditails p {
+        font-size: 15px;
+        text-align: center !important;
+    }
+    #website .count {
+        justify-content: center !important;
+        gap: 40px;
+    }
+    #website .count h4,
+    #website .count span {
+        text-align: center !important;
+    }
+    #website .last-card {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        margin-top: 50px !important;
+    }
+    #website .last-card .small-box {
+        width: 95%;
+        margin-top: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    #website .last-card .img {
+        margin: 0 auto !important;
+        display: flex;
+        justify-content: center;
+        align-items:center;
+    }
+
+
+    /*experience*/
+    #experience h3{
+        margin-top: -60px;
+        margin-bottom: 40px;
+    }
+
+    #experience .title::before{
+    top: 0;
+    left: -42px;
+    }
+
+    #experience .title::after{
+        top: 10px;
+        left: -32px;
+    }
+
+    #experience .container .row{
+        padding: 0 0 30px 50px;
+    }
+
+    #experience .title .linebar{
+        display: none;
+    }
+
+    #experience .container .row{
+        position: relative;
+    }
+
+    #experience .container .row::before{
+        content: "";
+        height: 100%;
+        border-right: 1px dashed #353535;
+        position: absolute;
+        left: 31px;
+        bottom:0;
+    }
+
+    #skil{
+        padding: 60px 0;
+    }
+    #skil .ditails h4{
+        font-size: 32px;
+        text-align: center;
+    }
+    #skil .ditails p{
+        font-size: 16px;
+        text-align: center;
+    }
+    #skil .ditails a{
+       font-size: 16px;
+       margin: auto;
+       display: inline-flex;
+       justify-content: center;
+    }
+
+    #skil .nav-tabs li button{
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+    .nav-tabs {
+    flex-direction: column;
+    align-items: center;
+   }
+    .nav-tabs .nav-item {
+    margin: 8px 0; 
+    width: 100%;
+    text-align: center;
+   }
+    .nav-tabs .btn {
+      margin-top: 10px;
+      width: 100%;
+      text-align: center;
+    }
+
+    #services h2.fw-bold {
+        font-size: 35px;
+    }
+
+    #services p.text-muted {
+        font-size: 16px;
+    }
+
+    .service-box p {
+        font-size: 15px;
+    }
+
+    .service-box {
+        height: auto;
+        padding: 30px 20px;
+    }
+    .active-box {
+        transform: translateY(0);
+        height: auto !important;
+    }
+
+    #testimonial .client {
+      text-align: center;
+      max-width: 500px;
+      margin: 0 auto 15px auto;
+      font-size: 16px;
+      line-height: 180%;
+    } 
+
+    #testimonial h6 {
+      text-align: center;
+      font-size: 20px;
+    }
+
+    #testimonial small {
+      text-align: center;
+      display: block;
+      font-size: 14px;
+    }
+
+    #testimonial .testimonial-img {
+      margin: 0 auto 20px auto;
+      display: block;
+    }
+
+    #testimonial .feetback h2,
+    #testimonial .feetback p {
+      text-align: center;
+   }
+
+  .newsletter-box {
+    padding: 45px 25px;
+    text-align: center;
+   }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input {
+    border-radius: 16px;
+    margin-bottom: 12px;
+    width: 100%;
+  }
+
+  .newsletter-form button {
+    border-radius: 16px;
+    width: 100%;
+  }
+
+  /* footer */
+
+  .footer-section {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  .footer-logo img {
+    margin: 0 auto 15px;
+  }
+  .shape {
+    display: none;
+  }
+  .footer-btn {
+    margin-bottom: 20px;
+  }
+  .footer-social {
+    margin-top: 10px;
+}
+
+}
