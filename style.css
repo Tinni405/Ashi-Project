@@ -1414,9 +1414,9 @@ color: #fff;
 font-family: var(--font-family);
 font-weight: 600;
 font-size: 30px;
-line-height: 175%;
+line-height: 164%;
 color: #353535;
-margin-bottom: 20px;
+margin-bottom: 25px;
 }
 
 /* Paragraph */
@@ -1424,9 +1424,9 @@ margin-bottom: 20px;
 font-family: var(--font-family);
 font-weight: 400;
 font-size: 18px;
-line-height: 250%;
+line-height: 200%;
 color: #7a7a7a;
-margin-bottom: 25px;
+margin-bottom: 45px;
 }
 
 /* Blog Meta */
@@ -1434,7 +1434,7 @@ margin-bottom: 25px;
 font-family: var(--font-family);
 font-weight: 400;
 font-size: 18px;
-line-height: 200%;
+line-height: 190%;
 color: #7a7a7a;
 gap: 25px;
 }
