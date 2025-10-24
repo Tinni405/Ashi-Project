@@ -229,14 +229,14 @@
         padding: 10px 25px;
         font-size: 14px;
     }
-    .nav-tabs {
-    flex-direction: column;
-    align-items: center;
+        .nav-tabs {
+        flex-direction: column;
+        align-items: center;
    }
     .nav-tabs .nav-item {
-    margin: 8px 0; 
-    width: 100%;
-    text-align: center;
+     margin: 8px 0; 
+     width: 100%;
+     text-align: center;
    }
     .nav-tabs .btn {
       margin-top: 10px;
@@ -330,7 +330,7 @@
     margin-bottom: 20px;
   }
   .footer-social {
-    margin-top: 10px;
+    margin-top:10px;
 }
 
    /*about part*/
@@ -346,5 +346,53 @@
     font-size: 16px;
     line-height: 175%;
   }
+ 
 
+  .timeline-item.left .dot { 
+    right:auto;
+    margin-top: -30px;
+}
+   
+  .timeline-item .left .linebar {
+    position: absolute;
+    left: 8px; 
+    top: 30px;  
+    width: 2px; 
+    height:390px; 
+    border-left: 2px dashed #ccc;
+    z-index: -1;
+  }
+
+.timeline-item.right .dot {
+    left: auto;
+    right: 0;
+    margin-bottom: -30px; 
+}
+
+/* LINEBAR LEFT */
+.timeline-item .linebar {
+  position: absolute;
+  left: 8px;
+  top: 30px;
+  width: 2px;
+  height: 150px;
+  border-left: 2px dashed #ccc;
+  z-index: -1;
+}
+
+/* LINEBAR RIGHT */
+timeline-item.right .linebar {
+  left: auto;
+  right: 20px;
+  border-left: none;
+  height: 200px;
+  border-right: 2px dashed #ccc;
+}
+
+  #blog p,
+  #blog .blog-meta {
+    text-align: center;
+    justify-content: center;
+  }
+  
 }
